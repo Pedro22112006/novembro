@@ -13,16 +13,23 @@
             <div class="header-content">
                 <div class="logo">
                     <div class="logo-icon">🎗️</div>
-                    <h1>Novembro Azul</h1>
+                    <h1 data-i18n="siteTitle">Novembro Azul</h1>
                 </div>
                 <nav>
                     <ul class="nav-menu">
-                        <li><a href="#sobre">Sobre</a></li>
-                        <li><a href="#prevencao">Prevenção</a></li>
-                        <li><a href="#sintomas">Sintomas</a></li>
-                        <li><a href="#exames">Exames</a></li>
-                        <li><a href="#estatisticas">Estatísticas</a></li>
+                        <li><a href="#sobre" data-i18n="navAbout">Sobre</a></li>
+                        <li><a href="#prevencao" data-i18n="navPrevention">Prevenção</a></li>
+                        <li><a href="#sintomas" data-i18n="navSymptoms">Sintomas</a></li>
+                        <li><a href="#exames" data-i18n="navExams">Exames</a></li>
+                        <li><a href="#estatisticas" data-i18n="navStatistics">Estatísticas</a></li>
                     </ul>
+                    <div class="language-selector">
+                        <select id="languageSelect">
+                            <option value="pt">🇧🇷 Português</option>
+                            <option value="en">🇺🇸 English</option>
+                            <option value="es">🇪🇸 Español</option>
+                        </select>
+                    </div>
                     <div class="hamburger">
                         <span></span>
                         <span></span>
@@ -38,13 +45,13 @@
         <div class="container">
             <div class="hero-content">
                 <div class="hero-text">
-                    <h2>Cuide da sua saúde, previna-se!</h2>
-                    <p>Novembro Azul é um movimento mundial que reforça a importância da prevenção e do diagnóstico precoce do câncer de próstata e outras doenças masculinas.</p>
-                    <button class="cta-button" id="saibaMaisBtn">Saiba Mais</button>
+                    <h2 data-i18n="heroTitle">Cuide da sua saúde, previna-se!</h2>
+                    <p data-i18n="heroDescription">Novembro Azul é um movimento mundial que reforça a importância da prevenção e do diagnóstico precoce do câncer de próstata e outras doenças masculinas.</p>
+                    <button class="cta-button" id="saibaMaisBtn" data-i18n="heroButton">Saiba Mais</button>
                 </div>
                 <div class="hero-image">
                     <div class="placeholder-image">
-                        <span>Imagem representativa do Novembro Azul</span>
+                        <span data-i18n="heroImageAlt">Imagem representativa do Novembro Azul</span>
                     </div>
                 </div>
             </div>
@@ -54,16 +61,16 @@
     <!-- Sobre -->
     <section id="sobre" class="section">
         <div class="container">
-            <h2 class="section-title">Sobre o Novembro Azul</h2>
+            <h2 class="section-title" data-i18n="aboutTitle">Sobre o Novembro Azul</h2>
             <div class="about-content">
                 <div class="about-text">
-                    <p>O Novembro Azul é uma campanha de conscientização realizada no mês de novembro dirigida à sociedade e, em especial, aos homens, para conscientização a respeito de doenças masculinas, com ênfase na prevenção e no diagnóstico precoce do câncer de próstata.</p>
-                    <p>A campanha começou em 2003, na Austrália, com o objetivo de chamar a atenção para a prevenção e o diagnóstico precoce de doenças que atingem a população masculina.</p>
-                    <p>No Brasil, o Novembro Azul foi trazido pelo Instituto Lado a Lado pela Vida em parceria com a Sociedade Brasileira de Urologia, com o objetivo de quebrar o preconceito masculino de ir ao médico e, quando necessário, realizar o exame de toque retal.</p>
+                    <p data-i18n="aboutText1">O Novembro Azul é uma campanha de conscientização realizada no mês de novembro dirigida à sociedade e, em especial, aos homens, para conscientização a respeito de doenças masculinas, com ênfase na prevenção e no diagnóstico precoce do câncer de próstata.</p>
+                    <p data-i18n="aboutText2">A campanha começou em 2003, na Austrália, com o objetivo de chamar a atenção para a prevenção e o diagnóstico precoce de doenças que atingem a população masculina.</p>
+                    <p data-i18n="aboutText3">No Brasil, o Novembro Azul foi trazido pelo Instituto Lado a Lado pela Vida em parceria com a Sociedade Brasileira de Urologia, com o objetivo de quebrar o preconceito masculino de ir ao médico e, quando necessário, realizar o exame de toque retal.</p>
                 </div>
                 <div class="about-image">
                     <div class="placeholder-image">
-                        <span>Imagem sobre a campanha</span>
+                        <span data-i18n="aboutImageAlt">Imagem sobre a campanha</span>
                     </div>
                 </div>
             </div>
@@ -73,27 +80,27 @@
     <!-- Prevenção -->
     <section id="prevencao" class="section bg-light">
         <div class="container">
-            <h2 class="section-title">Prevenção</h2>
+            <h2 class="section-title" data-i18n="preventionTitle">Prevenção</h2>
             <div class="cards-container">
                 <div class="card">
                     <div class="card-icon">🥗</div>
-                    <h3>Alimentação Saudável</h3>
-                    <p>Mantenha uma dieta rica em frutas, verduras, legumes, grãos e cereais integrais, com menos gordura, principalmente as de origem animal.</p>
+                    <h3 data-i18n="preventionCard1Title">Alimentação Saudável</h3>
+                    <p data-i18n="preventionCard1Text">Mantenha uma dieta rica em frutas, verduras, legumes, grãos e cereais integrais, com menos gordura, principalmente as de origem animal.</p>
                 </div>
                 <div class="card">
                     <div class="card-icon">🏃</div>
-                    <h3>Atividade Física</h3>
-                    <p>Pratique atividades físicas regularmente. Pelo menos 30 minutos de exercícios diários podem fazer uma grande diferença.</p>
+                    <h3 data-i18n="preventionCard2Title">Atividade Física</h3>
+                    <p data-i18n="preventionCard2Text">Pratique atividades físicas regularmente. Pelo menos 30 minutos de exercícios diários podem fazer uma grande diferença.</p>
                 </div>
                 <div class="card">
                     <div class="card-icon">⚖️</div>
-                    <h3>Peso Corporal</h3>
-                    <p>Mantenha o peso corporal adequado à altura. A obesidade está relacionada a maior risco de desenvolver câncer de próstata.</p>
+                    <h3 data-i18n="preventionCard3Title">Peso Corporal</h3>
+                    <p data-i18n="preventionCard3Text">Mantenha o peso corporal adequado à altura. A obesidade está relacionada a maior risco de desenvolver câncer de próstata.</p>
                 </div>
                 <div class="card">
                     <div class="card-icon">🚭</div>
-                    <h3>Evite Tabagismo</h3>
-                    <p>Não fume! O tabagismo é a principal causa de câncer evitável no mundo.</p>
+                    <h3 data-i18n="preventionCard4Title">Evite Tabagismo</h3>
+                    <p data-i18n="preventionCard4Text">Não fume! O tabagismo é a principal causa de câncer evitável no mundo.</p>
                 </div>
             </div>
         </div>
@@ -102,42 +109,42 @@
     <!-- Sintomas -->
     <section id="sintomas" class="section">
         <div class="container">
-            <h2 class="section-title">Sintomas do Câncer de Próstata</h2>
+            <h2 class="section-title" data-i18n="symptomsTitle">Sintomas do Câncer de Próstata</h2>
             <div class="symptoms-content">
                 <div class="symptoms-list">
                     <div class="symptom-item">
                         <span class="symptom-icon">💧</span>
                         <div>
-                            <h3>Dificuldade para urinar</h3>
-                            <p>Diminuição do jato de urina ou necessidade de urinar mais vezes durante o dia ou à noite.</p>
+                            <h3 data-i18n="symptom1Title">Dificuldade para urinar</h3>
+                            <p data-i18n="symptom1Text">Diminuição do jato de urina ou necessidade de urinar mais vezes durante o dia ou à noite.</p>
                         </div>
                     </div>
                     <div class="symptom-item">
                         <span class="symptom-icon">🩸</span>
                         <div>
-                            <h3>Sangue na urina</h3>
-                            <p>Presença de sangue na urina ou no sêmen.</p>
+                            <h3 data-i18n="symptom2Title">Sangue na urina</h3>
+                            <p data-i18n="symptom2Text">Presença de sangue na urina ou no sêmen.</p>
                         </div>
                     </div>
                     <div class="symptom-item">
                         <span class="symptom-icon">😣</span>
                         <div>
-                            <h3>Dor</h3>
-                            <p>Dor óssea, especialmente na região das costas, quadril e coxas.</p>
+                            <h3 data-i18n="symptom3Title">Dor</h3>
+                            <p data-i18n="symptom3Text">Dor óssea, especialmente na região das costas, quadril e coxas.</p>
                         </div>
                     </div>
                     <div class="symptom-item">
                         <span class="symptom-icon">⚡</span>
                         <div>
-                            <h3>Disfunção erétil</h3>
-                            <p>Dificuldade em manter ou ter uma ereção.</p>
+                            <h3 data-i18n="symptom4Title">Disfunção erétil</h3>
+                            <p data-i18n="symptom4Text">Dificuldade em manter ou ter uma ereção.</p>
                         </div>
                     </div>
                 </div>
                 <div class="symptoms-note">
                     <div class="note-box">
-                        <h3>Importante</h3>
-                        <p>A maioria dos cânceres de próstata não apresenta sintomas na fase inicial. Por isso, a realização de exames periódicos é fundamental para o diagnóstico precoce.</p>
+                        <h3 data-i18n="symptomsNoteTitle">Importante</h3>
+                        <p data-i18n="symptomsNoteText">A maioria dos cânceres de próstata não apresenta sintomas na fase inicial. Por isso, a realização de exames periódicos é fundamental para o diagnóstico precoce.</p>
                     </div>
                 </div>
             </div>
@@ -147,24 +154,24 @@
     <!-- Exames -->
     <section id="exames" class="section bg-light">
         <div class="container">
-            <h2 class="section-title">Exames de Rotina</h2>
+            <h2 class="section-title" data-i18n="examsTitle">Exames de Rotina</h2>
             <div class="exams-content">
                 <div class="exam-item">
-                    <h3>Exame de PSA</h3>
-                    <p>O PSA é uma proteína produzida pela próstata. Níveis elevados podem indicar a presença de câncer, mas também podem ser causados por outros fatores como inflamações ou aumento benigno da próstata.</p>
+                    <h3 data-i18n="exam1Title">Exame de PSA</h3>
+                    <p data-i18n="exam1Text">O PSA é uma proteína produzida pela próstata. Níveis elevados podem indicar a presença de câncer, mas também podem ser causados por outros fatores como inflamações ou aumento benigno da próstata.</p>
                 </div>
                 <div class="exam-item">
-                    <h3>Toque Retal</h3>
-                    <p>O exame de toque retal permite que o médico avalie o tamanho, forma e textura da próstata, identificando qualquer alteração suspeita.</p>
+                    <h3 data-i18n="exam2Title">Toque Retal</h3>
+                    <p data-i18n="exam2Text">O exame de toque retal permite que o médico avalie o tamanho, forma e textura da próstata, identificando qualquer alteração suspeita.</p>
                 </div>
                 <div class="exam-item">
-                    <h3>Quando fazer</h3>
-                    <p>Homens a partir dos 50 anos devem realizar os exames periodicamente. Para aqueles com histórico familiar da doença ou da raça negra, a recomendação é iniciar aos 45 anos.</p>
+                    <h3 data-i18n="exam3Title">Quando fazer</h3>
+                    <p data-i18n="exam3Text">Homens a partir dos 50 anos devem realizar os exames periodicamente. Para aqueles com histórico familiar da doença ou da raça negra, a recomendação é iniciar aos 45 anos.</p>
                 </div>
             </div>
             <div class="exam-reminder">
-                <h3>Lembre-se:</h3>
-                <p>O exame de toque retal é rápido, indolor e pode salvar sua vida. Não deixe que o preconceito coloque sua saúde em risco!</p>
+                <h3 data-i18n="examReminderTitle">Lembre-se:</h3>
+                <p data-i18n="examReminderText">O exame de toque retal é rápido, indolor e pode salvar sua vida. Não deixe que o preconceito coloque sua saúde em risco!</p>
             </div>
         </div>
     </section>
@@ -172,23 +179,23 @@
     <!-- Estatísticas -->
     <section id="estatisticas" class="section">
         <div class="container">
-            <h2 class="section-title">Estatísticas</h2>
+            <h2 class="section-title" data-i18n="statsTitle">Estatísticas</h2>
             <div class="stats-container">
                 <div class="stat-item">
                     <div class="stat-number" id="stat1">0</div>
-                    <div class="stat-label">Novos casos por ano no Brasil</div>
+                    <div class="stat-label" data-i18n="stat1Label">Novos casos por ano no Brasil</div>
                 </div>
                 <div class="stat-item">
                     <div class="stat-number" id="stat2">0</div>
-                    <div class="stat-label">Mortes por ano no Brasil</div>
+                    <div class="stat-label" data-i18n="stat2Label">Mortes por ano no Brasil</div>
                 </div>
                 <div class="stat-item">
                     <div class="stat-number" id="stat3">0</div>
-                    <div class="stat-label">Chance de cura com diagnóstico precoce</div>
+                    <div class="stat-label" data-i18n="stat3Label">Chance de cura com diagnóstico precoce</div>
                 </div>
             </div>
             <div class="stats-note">
-                <p>Fonte: Instituto Nacional de Câncer (INCA)</p>
+                <p data-i18n="statsSource">Fonte: Instituto Nacional de Câncer (INCA)</p>
             </div>
         </div>
     </section>
@@ -196,33 +203,33 @@
     <!-- FAQ -->
     <section class="section bg-light">
         <div class="container">
-            <h2 class="section-title">Perguntas Frequentes</h2>
+            <h2 class="section-title" data-i18n="faqTitle">Perguntas Frequentes</h2>
             <div class="faq-container">
                 <div class="faq-item">
                     <div class="faq-question">
-                        <h3>O exame de toque retal dói?</h3>
+                        <h3 data-i18n="faq1Question">O exame de toque retal dói?</h3>
                         <span class="faq-toggle">+</span>
                     </div>
                     <div class="faq-answer">
-                        <p>Não, o exame é rápido (dura apenas alguns segundos) e pode causar apenas um pequeno desconforto, mas não é doloroso.</p>
+                        <p data-i18n="faq1Answer">Não, o exame é rápido (dura apenas alguns segundos) e pode causar apenas um pequeno desconforto, mas não é doloroso.</p>
                     </div>
                 </div>
                 <div class="faq-item">
                     <div class="faq-question">
-                        <h3>Com que frequência devo fazer os exames?</h3>
+                        <h3 data-i18n="faq2Question">Com que frequência devo fazer os exames?</h3>
                         <span class="faq-toggle">+</span>
                     </div>
                     <div class="faq-answer">
-                        <p>A recomendação é que homens a partir de 50 anos façam os exames anualmente. Para aqueles com fatores de risco, a partir dos 45 anos.</p>
+                        <p data-i18n="faq2Answer">A recomendação é que homens a partir de 50 anos façam os exames anualmente. Para aqueles com fatores de risco, a partir dos 45 anos.</p>
                     </div>
                 </div>
                 <div class="faq-item">
                     <div class="faq-question">
-                        <h3>O câncer de próstata tem cura?</h3>
+                        <h3 data-i18n="faq3Question">O câncer de próstata tem cura?</h3>
                         <span class="faq-toggle">+</span>
                     </div>
                     <div class="faq-answer">
-                        <p>Sim, quando diagnosticado precocemente, as chances de cura são superiores a 90%.</p>
+                        <p data-i18n="faq3Answer">Sim, quando diagnosticado precocemente, as chances de cura são superiores a 90%.</p>
                     </div>
                 </div>
             </div>
@@ -236,30 +243,46 @@
                 <div class="footer-info">
                     <div class="logo">
                         <div class="logo-icon">🎗️</div>
-                        <h2>Novembro Azul</h2>
+                        <h2 data-i18n="siteTitle">Novembro Azul</h2>
                     </div>
-                    <p>Conscientização sobre a saúde masculina e prevenção do câncer de próstata.</p>
+                    <p data-i18n="footerDescription">Conscientização sobre a saúde masculina e prevenção do câncer de próstata.</p>
                 </div>
                 <div class="footer-links">
-                    <h3>Links Úteis</h3>
+                    <h3 data-i18n="footerLinksTitle">Links Úteis</h3>
                     <ul>
-                        <li><a href="https://www.inca.gov.br/" target="_blank">INCA</a></li>
-                        <li><a href="https://sburo.org.br/" target="_blank">Sociedade Brasileira de Urologia</a></li>
-                        <li><a href="https://ladoaladopelavida.org.br/" target="_blank">Instituto Lado a Lado pela Vida</a></li>
+                        <li><a href="https://www.inca.gov.br/" target="_blank" data-i18n="footerLink1">INCA</a></li>
+                        <li><a href="https://sburo.org.br/" target="_blank" data-i18n="footerLink2">Sociedade Brasileira de Urologia</a></li>
+                        <li><a href="https://ladoaladopelavida.org.br/" target="_blank" data-i18n="footerLink3">Instituto Lado a Lado pela Vida</a></li>
                     </ul>
                 </div>
                 <div class="footer-cta">
-                    <h3>Cuide da sua saúde</h3>
-                    <p>Agende uma consulta com um urologista!</p>
-                    <button class="cta-button" id="consultaBtn">Encontrar um médico</button>
+                    <h3 data-i18n="footerCtaTitle">Cuide da sua saúde</h3>
+                    <p data-i18n="footerCtaText">Agende uma consulta com um urologista!</p>
+                    <button class="cta-button" id="consultaBtn" data-i18n="footerCtaButton">Encontrar um médico</button>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2023 Novembro Azul - Todos os direitos reservados</p>
+                <p data-i18n="footerCopyright">&copy; 2023 Novembro Azul - Todos os direitos reservados</p>
             </div>
         </div>
     </footer>
 
+        <!-- Botão do WhatsApp -->
+    <div class="whatsapp-float" id="whatsappButton">
+        <div class="whatsapp-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893c0-3.18-1.24-6.169-3.495-8.418" fill="currentColor"/>
+            </svg>
+        </div>
+        <span class="whatsapp-text" data-i18n="whatsappMessage">Fale conosco</span>
+    </div>
+
+    <script src="i18n.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
+    <script src="i18n.js"></script>
     <script src="script.js"></script>
 </body>
 </html>

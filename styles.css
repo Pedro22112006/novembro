@@ -63,6 +63,12 @@ header {
     font-weight: 700;
 }
 
+nav {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
 .nav-menu {
     display: flex;
     list-style: none;
@@ -78,6 +84,21 @@ header {
 
 .nav-menu a:hover {
     opacity: 0.8;
+}
+
+.language-selector select {
+    background-color: transparent;
+    color: var(--branco);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    border-radius: 5px;
+    padding: 0.5rem;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.language-selector select option {
+    background-color: var(--azul-principal);
+    color: var(--branco);
 }
 
 .hamburger {
@@ -458,4 +479,195 @@ footer {
     .section-title {
         font-size: 1.5rem;
     }
+    
+    .language-selector {
+        margin-left: auto;
+        margin-right: 1rem;
+    }
+
+    /* Botão do WhatsApp */
+.whatsapp-float {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: #25D366;
+    color: white;
+    border-radius: 50px;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 0 4px 12px rgba(37, 211, 102, 0.3);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    z-index: 1000;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.whatsapp-float:hover {
+    background-color: #128C7E;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(37, 211, 102, 0.4);
+}
+
+.whatsapp-icon {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.whatsapp-text {
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+/* Modal do WhatsApp */
+.whatsapp-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1001;
+    justify-content: center;
+    align-items: center;
+}
+
+.whatsapp-modal.active {
+    display: flex;
+}
+
+.whatsapp-modal-content {
+    background-color: white;
+    border-radius: 15px;
+    padding: 2rem;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.whatsapp-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 1.5rem;
+}
+
+.whatsapp-modal-icon {
+    color: #25D366;
+    font-size: 2rem;
+}
+
+.whatsapp-modal-title {
+    color: var(--azul-principal);
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.whatsapp-modal-body {
+    margin-bottom: 2rem;
+}
+
+.whatsapp-modal-text {
+    color: var(--cinza-escuro);
+    margin-bottom: 1.5rem;
+    line-height: 1.5;
+}
+
+.whatsapp-options {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.whatsapp-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    border: 2px solid var(--azul-suave);
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: inherit;
+}
+
+.whatsapp-option:hover {
+    border-color: var(--azul-claro);
+    background-color: var(--azul-suave);
+}
+
+.option-icon {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #25D366;
+}
+
+.option-text {
+    flex: 1;
+    text-align: left;
+}
+
+.option-title {
+    font-weight: 600;
+    color: var(--azul-principal);
+    margin-bottom: 2px;
+}
+
+.option-description {
+    font-size: 0.8rem;
+    color: var(--cinza-escuro);
+    opacity: 0.8;
+}
+
+.whatsapp-modal-close {
+    background-color: var(--cinza-claro);
+    color: var(--cinza-escuro);
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background-color 0.3s;
+    margin-top: 1rem;
+}
+
+.whatsapp-modal-close:hover {
+    background-color: #e2e8f0;
+}
+
+/* Responsividade para o botão do WhatsApp */
+@media (max-width: 768px) {
+    .whatsapp-float {
+        bottom: 20px;
+        right: 20px;
+        padding: 10px 16px;
+    }
+    
+    .whatsapp-text {
+        display: none;
+    }
+    
+    .whatsapp-float:hover .whatsapp-text {
+        display: block;
+        position: absolute;
+        right: 100%;
+        margin-right: 10px;
+        background-color: #25D366;
+        padding: 5px 10px;
+        border-radius: 5px;
+        white-space: nowrap;
+    }
+}
 }
